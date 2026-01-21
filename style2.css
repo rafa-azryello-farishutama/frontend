@@ -1,0 +1,37 @@
+.fotodummy{
+    position: relative;
+    padding: 60px 0;
+}
+
+.foto{
+    position: absolute;
+    width: 220px;
+    margin-top: 90px;
+    transform: rotate(-75deg);
+    margin-left: 500px;
+}
+
+.tulisan{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 245px;
+}
+
+.kotak{
+    text-align: center;
+    width: 110px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: #004d40;
+
+    display: flex;
+    margin-left: 589px;
+    justify-content: center;
+    align-items: center;
+}
+
+.kotak a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
